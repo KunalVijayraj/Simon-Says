@@ -1,0 +1,44 @@
+body {
+    background-color: beige;
+    text-align: center;
+}
+
+.first-box {
+    display: flex;
+    justify-content: center;
+}
+.second-box {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border: 0.4rem solid black;
+    border-radius: 40%;
+    margin: 1rem;
+}
+
+.one {
+    background-color: #cdb4db;
+}
+.two {
+    background-color: #87c38f;
+}
+.three {
+    background-color: #f08080;
+}
+.four {
+    background-color: #dda15e;
+}
+
+.gameFlash {
+    background-color: white;
+}
+.userFlash {
+    background-color: #00a6fb;
+}
+.gameOver {
+    background-color: #ff206e;
+}
